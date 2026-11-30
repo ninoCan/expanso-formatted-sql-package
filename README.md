@@ -1,4 +1,4 @@
-# lighting-sql
+# espanso-lighting-sql
 
 Write SQL faster with a compact set of mnemonic Espanso text expansions. Type a short trigger, and Espanso expands it into a ready-to-edit SQL clause or template with your cursor placed where you need it.
 
